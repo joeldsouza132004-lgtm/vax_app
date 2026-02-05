@@ -1,0 +1,6 @@
+azure-functions
+requests
+pytesseract
+opencv-python
+numpy
+Pillow
